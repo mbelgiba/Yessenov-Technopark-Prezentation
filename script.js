@@ -3,6 +3,7 @@ const translations = {
     "nav.about": "О среде",
     "nav.program": "Программа",
     "nav.study": "Что изучают",
+    "nav.curriculum": "Карта знаний",
     "nav.contact": "Контакты",
     "hero.eyebrow": "YESSENOV SCHOOL / 01EDU AKTAU",
     "hero.title": "Yessenov Technopark",
@@ -87,6 +88,7 @@ const translations = {
     "nav.about": "Орта",
     "nav.program": "Бағдарлама",
     "nav.study": "Оқу бағыты",
+    "nav.curriculum": "Білім картасы",
     "nav.contact": "Байланыс",
     "hero.eyebrow": "YESSENOV SCHOOL / 01EDU AKTAU",
     "hero.title": "Yessenov Technopark",
@@ -171,6 +173,7 @@ const translations = {
     "nav.about": "Environment",
     "nav.program": "Program",
     "nav.study": "Study",
+    "nav.curriculum": "Knowledge map",
     "nav.contact": "Contacts",
     "hero.eyebrow": "YESSENOV SCHOOL / 01EDU AKTAU",
     "hero.title": "Yessenov Technopark",
@@ -255,6 +258,23 @@ const translations = {
 
 const buttons = document.querySelectorAll(".lang-btn");
 const translatable = document.querySelectorAll("[data-i18n]");
+const storageKey = "yt-language";
+
+function getSavedLanguage() {
+  try {
+    return localStorage.getItem(storageKey);
+  } catch {
+    return null;
+  }
+}
+
+function saveLanguage(lang) {
+  try {
+    localStorage.setItem(storageKey, lang);
+  } catch {
+    // The language switcher still works even when browser storage is disabled.
+  }
+}
 
 function setLanguage(lang) {
   const dictionary = translations[lang] || translations.ru;
@@ -273,11 +293,11 @@ function setLanguage(lang) {
   });
 
   document.documentElement.lang = lang;
-  localStorage.setItem("yt-language", lang);
+  saveLanguage(lang);
 }
 
 buttons.forEach((button) => {
   button.addEventListener("click", () => setLanguage(button.dataset.lang));
 });
 
-setLanguage(localStorage.getItem("yt-language") || "ru");
+setLanguage(getSavedLanguage() || "ru");

@@ -35,19 +35,6 @@ body {
   overflow-x: hidden;
 }
 
-body::before {
-  position: fixed;
-  inset: 76px 0 auto;
-  z-index: -1;
-  height: 380px;
-  content: "";
-  background:
-    radial-gradient(circle at 18% 28%, rgba(32, 183, 216, 0.12), transparent 24%),
-    radial-gradient(circle at 82% 18%, rgba(255, 111, 97, 0.12), transparent 22%),
-    linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(36, 84, 214, 0.045), rgba(255, 255, 255, 0));
-  pointer-events: none;
-}
-
 img {
   display: block;
   max-width: 100%;
@@ -71,129 +58,6 @@ a {
   border-bottom: 1px solid rgba(230, 234, 240, 0.78);
   background: rgba(255, 255, 255, 0.86);
   backdrop-filter: blur(18px);
-}
-
-.sakura {
-  position: fixed;
-  inset: 0;
-  z-index: 12;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.sakura span {
-  position: absolute;
-  top: -40px;
-  left: var(--left);
-  width: var(--size);
-  height: calc(var(--size) * 0.72);
-  border-radius: 70% 20% 70% 20%;
-  opacity: 0.68;
-  background: linear-gradient(135deg, rgba(255, 204, 220, 0.95), rgba(255, 130, 166, 0.72));
-  box-shadow: 0 0 16px rgba(255, 151, 183, 0.18);
-  transform: rotate(var(--rotate));
-  animation: sakura-fall var(--duration) linear infinite;
-  animation-delay: var(--delay);
-}
-
-.sakura span:nth-child(1) {
-  --left: 7vw;
-  --size: 13px;
-  --rotate: 18deg;
-  --duration: 17s;
-  --delay: -4s;
-}
-
-.sakura span:nth-child(2) {
-  --left: 18vw;
-  --size: 10px;
-  --rotate: -24deg;
-  --duration: 22s;
-  --delay: -9s;
-}
-
-.sakura span:nth-child(3) {
-  --left: 29vw;
-  --size: 15px;
-  --rotate: 42deg;
-  --duration: 19s;
-  --delay: -14s;
-}
-
-.sakura span:nth-child(4) {
-  --left: 41vw;
-  --size: 11px;
-  --rotate: -12deg;
-  --duration: 24s;
-  --delay: -7s;
-}
-
-.sakura span:nth-child(5) {
-  --left: 52vw;
-  --size: 14px;
-  --rotate: 33deg;
-  --duration: 18s;
-  --delay: -2s;
-}
-
-.sakura span:nth-child(6) {
-  --left: 63vw;
-  --size: 9px;
-  --rotate: -38deg;
-  --duration: 21s;
-  --delay: -12s;
-}
-
-.sakura span:nth-child(7) {
-  --left: 74vw;
-  --size: 16px;
-  --rotate: 8deg;
-  --duration: 25s;
-  --delay: -5s;
-}
-
-.sakura span:nth-child(8) {
-  --left: 84vw;
-  --size: 12px;
-  --rotate: -18deg;
-  --duration: 20s;
-  --delay: -16s;
-}
-
-.sakura span:nth-child(9) {
-  --left: 91vw;
-  --size: 10px;
-  --rotate: 28deg;
-  --duration: 23s;
-  --delay: -10s;
-}
-
-.sakura span:nth-child(10) {
-  --left: 36vw;
-  --size: 8px;
-  --rotate: -8deg;
-  --duration: 27s;
-  --delay: -19s;
-}
-
-@keyframes sakura-fall {
-  0% {
-    translate: 0 -8vh;
-    rotate: 0deg;
-  }
-
-  35% {
-    translate: 38px 38vh;
-  }
-
-  70% {
-    translate: -26px 76vh;
-  }
-
-  100% {
-    translate: 30px 112vh;
-    rotate: 260deg;
-  }
 }
 
 .brand {
@@ -284,7 +148,7 @@ a {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(520px, 0.9fr) minmax(640px, 1.1fr);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: clamp(42px, 5vw, 96px);
   align-items: center;
   min-height: calc(100vh - 76px);
@@ -464,7 +328,7 @@ h3 {
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1.35fr repeat(3, 1fr);
+  grid-template-columns: minmax(0, 1.35fr) repeat(3, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -535,7 +399,7 @@ h3 {
 
 .timeline {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
 }
 
@@ -606,7 +470,7 @@ h3 {
 
 .skill-list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
   margin-top: 28px;
 }
@@ -636,7 +500,7 @@ h3 {
 
 .curriculum-showcase {
   display: grid;
-  grid-template-columns: minmax(360px, 0.46fr) minmax(680px, 1fr);
+  grid-template-columns: minmax(0, 0.46fr) minmax(0, 1fr);
   gap: 22px;
   align-items: stretch;
   margin-bottom: 22px;
@@ -703,7 +567,7 @@ h3 {
 
 .opportunities {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -739,7 +603,7 @@ h3 {
 
 .contact-card {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   padding: 14px;
   border: 1px solid var(--line);
@@ -843,14 +707,13 @@ h3 {
   }
 
   .language-switcher {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     width: 100%;
   }
 
   .lang-btn {
     min-width: 0;
-    width: 100%;
-    flex: 1 1 0;
   }
 
   .nav {
@@ -861,6 +724,8 @@ h3 {
   .section-band {
     width: calc(100vw - 28px);
     max-width: calc(100vw - 28px);
+    margin-right: auto;
+    margin-left: auto;
     padding-right: 0;
     padding-left: 0;
   }
