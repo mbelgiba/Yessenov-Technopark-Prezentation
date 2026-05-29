@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Yessenov Technopark presentation for new students in Kazakh, Russian and English."
+    />
+    <title>Yessenov Technopark</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sakura" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Yessenov Technopark">
+        <span class="brand-mark">YT</span>
+        <span>
+          <strong>Yessenov</strong>
+          <small>Technopark</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about" data-i18n="nav.about">О среде</a>
+        <a href="#program" data-i18n="nav.program">Программа</a>
+        <a href="#study" data-i18n="nav.study">Что изучают</a>
+        <a href="#contact" data-i18n="nav.contact">Контакты</a>
+      </nav>
+
+      <div class="language-switcher" aria-label="Language switcher">
+        <button class="lang-btn active" type="button" data-lang="ru">RU</button>
+        <button class="lang-btn" type="button" data-lang="kk">KZ</button>
+        <button class="lang-btn" type="button" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">YESSENOV SCHOOL / 01EDU AKTAU</p>
+          <h1 data-i18n="hero.title">Yessenov Technopark</h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Образовательная среда нового поколения в Актау, где студенты учатся программированию,
+            работают над реальными проектами и растут в команде без традиционных лекций.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#program" data-i18n="hero.primary">Посмотреть обучение</a>
+            <a class="secondary-action" href="https://technopark.yu.edu.kz/yessenovschool/" target="_blank" rel="noreferrer" data-i18n="hero.secondary">Официальная страница</a>
+          </div>
+          <div class="stats-grid" aria-label="Key facts">
+            <div>
+              <strong>18+</strong>
+              <span data-i18n="stats.age">возраст для поступления</span>
+            </div>
+            <div>
+              <strong>4</strong>
+              <span data-i18n="stats.pool">недели интенсивного отбора</span>
+            </div>
+            <div>
+              <strong>50+</strong>
+              <span data-i18n="stats.projects">проектов к концу базового этапа</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Technopark building">
+          <img src="assets/technopark-exterior.png" alt="Yessenov Technopark building in Aktau" />
+          <div class="glass-note">
+            <span data-i18n="hero.noteTitle">Кампус</span>
+            <strong data-i18n="hero.note">32 микрорайон, главный корпус</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about-grid">
+        <div class="section-intro">
+          <p class="eyebrow" data-i18n="about.eyebrow">Как устроена среда</p>
+          <h2 data-i18n="about.title">Место, где обучение похоже на работу в технологической команде</h2>
+          <p data-i18n="about.text">
+            Technopark объединяет 01edu, FabLab, Huawei ICT Academy, учебные аудитории и пространства
+            для проектов. Студенты получают практику, поддержку сообщества и доступ к современной
+            инфраструктуре.
+          </p>
+        </div>
+
+        <div class="feature-card blue">
+          <span class="card-number">01</span>
+          <h3 data-i18n="about.card1.title">Peer-to-peer обучение</h3>
+          <p data-i18n="about.card1.text">Студенты учатся друг у друга, разбирают задачи в командах и получают реальные навыки через практику.</p>
+        </div>
+        <div class="feature-card green">
+          <span class="card-number">02</span>
+          <h3 data-i18n="about.card2.title">Проектный формат</h3>
+          <p data-i18n="about.card2.text">Каждый этап строится вокруг задач, которые можно добавить в портфолио и показать будущим работодателям.</p>
+        </div>
+        <div class="feature-card coral">
+          <span class="card-number">03</span>
+          <h3 data-i18n="about.card3.title">Современные лаборатории</h3>
+          <p data-i18n="about.card3.text">FabLab, VR/AR, AI и учебные центры помогают превращать идеи в прототипы, продукты и стартапы.</p>
+        </div>
+      </section>
+
+      <section id="program" class="section program">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="program.eyebrow">Путь студента</p>
+          <h2 data-i18n="program.title">От отбора до специализации</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span>1</span>
+            <h3 data-i18n="program.phase1.title">Заявка и отбор</h3>
+            <p data-i18n="program.phase1.text">Две онлайн-игры проверяют логическое мышление примерно за 90 минут. Лучшие кандидаты проходят в Pool.</p>
+          </article>
+          <article class="timeline-item">
+            <span>2</span>
+            <h3 data-i18n="program.phase2.title">Pool: 4 недели</h3>
+            <p data-i18n="program.phase2.text">Интенсивное погружение в программирование, командную работу и культуру самостоятельного обучения.</p>
+          </article>
+          <article class="timeline-item">
+            <span>3</span>
+            <h3 data-i18n="program.phase3.title">Базовое обучение: 18 месяцев</h3>
+            <p data-i18n="program.phase3.text">Практика full-stack разработки, более 50 проектов, хакатоны и регулярные coding meetups.</p>
+          </article>
+          <article class="timeline-item">
+            <span>4</span>
+            <h3 data-i18n="program.phase4.title">Специализация: 6 месяцев</h3>
+            <p data-i18n="program.phase4.text">AI, Game Development, Blockchain, Cybersecurity или Mobile Development для будущей карьеры.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="study" class="section study-layout">
+        <div class="image-panel">
+          <img src="assets/meeting-room.png" alt="Meeting room inside Yessenov Technopark" />
+          <div class="floating-panel">
+            <strong data-i18n="study.panelTitle">Формат</strong>
+            <span data-i18n="study.panelText">Очно, 2 этаж Yessenov Technopark</span>
+          </div>
+        </div>
+
+        <div>
+          <p class="eyebrow" data-i18n="study.eyebrow">Что изучают</p>
+          <h2 data-i18n="study.title">Языки, технологии и мышление разработчика</h2>
+          <div class="skill-list">
+            <article>
+              <h3>Golang</h3>
+              <p data-i18n="study.go">Высокопроизводительные и масштабируемые системы, серверная разработка и чистая архитектура.</p>
+            </article>
+            <article>
+              <h3>Rust</h3>
+              <p data-i18n="study.rust">Безопасные системные приложения, надежная работа с памятью и высоконагруженные решения.</p>
+            </article>
+            <article>
+              <h3>JavaScript</h3>
+              <p data-i18n="study.js">Веб-приложения, интерактивные интерфейсы и практическая full-stack разработка.</p>
+            </article>
+            <article>
+              <h3 data-i18n="study.extraTitle">Дополнительно</h3>
+              <p data-i18n="study.extra">Python, Java, AI, машинное обучение, big data, mobile, web и game development.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="curriculum" class="section curriculum">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="curriculum.eyebrow">Карта знаний</p>
+          <h2 data-i18n="curriculum.title">Задания открывают следующий уровень</h2>
+          <p data-i18n="curriculum.text">
+            Учебная траектория построена как последовательная карта: от первых задач до сложных командных проектов.
+          </p>
+        </div>
+
+        <div class="curriculum-showcase">
+          <div class="curriculum-copy">
+            <article>
+              <span>01</span>
+              <h3 data-i18n="curriculum.pool.title">Бассейн</h3>
+              <p data-i18n="curriculum.pool.text">
+                Интенсивная стартовая среда: каждый день задачи, проверка логики, командная работа и привыкание к peer-to-peer формату.
+              </p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3 data-i18n="curriculum.piscine.title">Piscine Go / Golang</h3>
+              <p data-i18n="curriculum.piscine.text">
+                Практика алгоритмов, терминала, Git, базовой архитектуры и серверного мышления через последовательные проекты.
+              </p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3 data-i18n="curriculum.module.title">Module map</h3>
+              <p data-i18n="curriculum.module.text">
+                На платформе видно направления: Full-Stack, AI, Video Games, Cloud DevOps, Blockchain, Cybersecurity и Mobile Applications.
+              </p>
+            </article>
+          </div>
+
+          <a
+            class="module-preview"
+            href="https://01yessenov.yu.edu.kz/intra/yessenov-technopark/module?event=37"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Open 01Edu module map"
+          >
+            <img src="assets/01edu-module.png" alt="01Edu module map with learning branches" />
+          </a>
+        </div>
+      </section>
+
+      <section class="section opportunities">
+        <div class="opportunity-card yellow">
+          <h3 data-i18n="opportunities.career.title">Карьера</h3>
+          <p data-i18n="opportunities.career.text">Консультации, резюме, портфолио и связи с индустриальными партнерами помогают перейти от обучения к работе.</p>
+        </div>
+        <div class="opportunity-card violet">
+          <h3 data-i18n="opportunities.community.title">Сообщество</h3>
+          <p data-i18n="opportunities.community.text">Студенты участвуют в хакатонах, воркшопах и событиях, где находят команду для совместных проектов.</p>
+        </div>
+        <div class="opportunity-card mint">
+          <h3 data-i18n="opportunities.startup.title">Стартапы</h3>
+          <p data-i18n="opportunities.startup.text">Technopark дает доступ к оборудованию, пространствам и экспертной поддержке для первых продуктов.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div>
+          <p class="eyebrow" data-i18n="contact.eyebrow">Контакты</p>
+          <h2 data-i18n="contact.title">Приходи посмотреть среду лично</h2>
+          <p data-i18n="contact.text">Yessenov Technopark находится в главном корпусе Yessenov University в Актау.</p>
+        </div>
+        <address class="contact-card">
+          <a href="https://maps.google.com/?q=Yessenov%20Technopark%20Aktau%2032%20microdistrict" target="_blank" rel="noreferrer">
+            <strong data-i18n="contact.addressTitle">Адрес</strong>
+            <span data-i18n="contact.address">Актау, 32 микрорайон, главный корпус, индекс 130000</span>
+          </a>
+          <a href="tel:+77718663156">
+            <strong data-i18n="contact.phoneTitle">Телефон</strong>
+            <span>+7 771 866 3156</span>
+          </a>
+          <a href="mailto:technopark@yu.edu.kz">
+            <strong>Email</strong>
+            <span>technopark@yu.edu.kz</span>
+          </a>
+        </address>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Yessenov Technopark</span>
+      <span data-i18n="footer.sources">Материалы адаптированы по официальным страницам Technopark и 01edu.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
